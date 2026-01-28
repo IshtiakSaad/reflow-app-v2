@@ -1,0 +1,82 @@
+/* ============================================================================
+   CSS CUSTOM PROPERTIES (Design Tokens) - Professional Theme
+   ============================================================================ */
+
+:root {
+    /* Primary Brand Color */
+    --primary: #135bec;
+    --primary-hover: #0d4ac4;
+    --primary-light: rgba(19, 91, 236, 0.1);
+
+    /* Background Colors - Light Mode */
+    --bg-light: #f6f6f8;
+    --surface-light: #ffffff;
+
+    /* Background Colors - Dark Mode */
+    --bg-dark: #111318;
+    --surface-dark: #1c1f27;
+    --bg-darker: #0d1016;
+
+    /* Border Colors */
+    --border-light: #e5e7eb;
+    --border-dark: #282e39;
+
+    /* Text Colors - Light Mode */
+    --text-primary-light: #0f172a;
+    --text-secondary-light: #64748b;
+    --text-muted-light: #94a3b8;
+
+    /* Text Colors - Dark Mode */
+    --text-primary-dark: #ffffff;
+    --text-secondary-dark: #9da6b9;
+    --text-muted-dark: #64748b;
+
+    /* Status Colors */
+    --success: #10b981;
+    --error: #ef4444;
+    --warning: #f59e0b;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --shadow-primary: 0 0 30px -5px rgba(19, 91, 236, 0.3);
+
+    /* Typography */
+    --font-display: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-body: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+
+    /* Border Radius */
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-full: 9999px;
+}
+
+/* Light mode (default) */
+body {
+    --bg-primary: var(--bg-light);
+    --bg-secondary: var(--surface-light);
+    --text-primary: var(--text-primary-light);
+    --text-secondary: var(--text-secondary-light);
+    --text-muted: var(--text-muted-light);
+    --border: var(--border-light);
+}
+
+/* Dark mode */
+body.dark {
+    --bg-primary: var(--bg-dark);
+    --bg-secondary: var(--surface-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --text-muted: var(--text-muted-dark);
+    --border: var(--border-dark);
+}

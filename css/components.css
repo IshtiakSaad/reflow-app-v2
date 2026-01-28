@@ -1,0 +1,503 @@
+/* ============================================================================
+   UI COMPONENTS - Professional & Trustworthy
+   ============================================================================ */
+
+/* Theme Toggle Button */
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.theme-toggle:hover {
+    color: var(--text-primary);
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.theme-toggle .material-symbols-outlined {
+    font-size: 1.25rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1.5rem;
+    border: none;
+    border-radius: var(--radius-lg);
+    font-family: var(--font-display);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 4px 12px rgba(19, 91, 236, 0.2);
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(19, 91, 236, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+    color: var(--text-primary);
+    border-color: var(--primary);
+}
+
+/* Dropzone */
+.dropzone-container {
+    width: 100%;
+    max-width: 640px;
+    margin: 1rem auto 0;
+}
+
+.dropzone {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 4rem 1.5rem;
+    border: 2px dashed var(--border);
+    border-radius: var(--radius-xl);
+    background: var(--bg-secondary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dropzone:hover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.dropzone:hover .dropzone-icon-wrapper {
+    transform: scale(1.1);
+}
+
+.dropzone:hover .dropzone-icon {
+    color: var(--primary);
+}
+
+.dropzone.drag-over {
+    border-color: var(--primary);
+    background: var(--primary-light);
+    transform: scale(1.02);
+}
+
+.dropzone.processing {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.dropzone-icon-wrapper {
+    width: 4rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    background: rgba(100, 116, 139, 0.1);
+    transition: all 0.3s ease;
+}
+
+body.dark .dropzone-icon-wrapper {
+    background: var(--border-dark);
+}
+
+.dropzone-icon {
+    font-size: 2rem;
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+}
+
+.dropzone-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dropzone-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.dropzone-subtitle {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.file-input {
+    display: none;
+}
+
+/* Feature Pills */
+.feature-pills {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.feature-pill {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.feature-pill-icon {
+    font-size: 1rem;
+}
+
+/* Badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: var(--surface-dark);
+    border: 1px solid var(--border-dark);
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.badge-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: var(--radius-full);
+    background: var(--success);
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Processing Overlay */
+.processing-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(17, 19, 24, 0.95);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+}
+
+.processing-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.processing-content {
+    text-align: center;
+    max-width: 400px;
+    padding: 2rem;
+}
+
+.spinner {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 1.5rem;
+    border: 3px solid rgba(19, 91, 236, 0.1);
+    border-top-color: var(--primary);
+    border-radius: var(--radius-full);
+    animation: spin 0.8s linear infinite;
+}
+
+.phase-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.phase-detail {
+    font-size: 0.875rem;
+    color: var(--text-secondary-dark);
+    margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--primary);
+    width: 0%;
+    transition: width 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: shimmer 2s infinite;
+}
+
+.page-counter {
+    font-size: 0.75rem;
+    color: var(--text-muted-dark);
+}
+
+/* Error/Success Overlays */
+.error-overlay,
+.success-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(17, 19, 24, 0.95);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+}
+
+.error-overlay.active,
+.success-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.error-content,
+.success-content {
+    text-align: center;
+    max-width: 400px;
+    padding: 2rem;
+    background: var(--surface-dark);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-dark);
+    animation: scaleIn 0.3s ease;
+}
+
+.error-icon,
+.success-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.error-icon {
+    color: var(--error);
+}
+
+.success-icon {
+    color: var(--success);
+}
+
+.error-title,
+.success-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: white;
+}
+
+.error-message,
+.success-message {
+    font-size: 0.875rem;
+    color: var(--text-secondary-dark);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Card */
+.card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: rgba(19, 91, 236, 0.3);
+}
+
+.card-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-lg);
+    background: rgba(100, 116, 139, 0.1);
+    margin-bottom: 0.75rem;
+}
+
+body.dark .card-icon {
+    background: var(--border-dark);
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+}
+
+.card-description {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Device Indicator */
+.device-indicator {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-md);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    z-index: 100;
+}
+
+.device-class {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.dev-credit {
+    margin-top: auto;
+    /* Pushes to bottom of container */
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+.separator {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(to right, transparent, var(--border), transparent);
+    margin-bottom: 1.5rem;
+}
+
+.credit-content {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.engineer-name {
+    color: var(--text-secondary);
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.engineer-name:hover {
+    color: var(--accent-cyan);
+    cursor: default;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--success);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--success);
+    display: inline-block;
+}
+
+.version {
+    padding: 2px 6px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 0.6rem;
+}
+
+.engineer-link {
+    text-decoration: none;
+    /* Removes the default underline */
+    position: relative;
+    display: inline-block;
+}
+
+.engineer-name {
+    color: var(--text-secondary);
+    font-weight: 700;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover Effect: Glowing Cyan and a subtle underline */
+.engineer-link:hover .engineer-name {
+    color: var(--accent-cyan);
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+/* Optional: Animated underline on hover */
+.engineer-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--accent-cyan);
+    transition: width 0.3s ease;
+}
+
+.engineer-link:hover::after {
+    width: 100%;
+}
+
+/* Mobile Tweak: Ensure footer stays at the bottom on short screens */
+@media (max-height: 700px) {
+    .dev-credit {
+        padding-top: 1rem;
+    }
+}

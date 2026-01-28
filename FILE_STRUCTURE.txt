@@ -1,0 +1,29 @@
+reflow-app/
+│
+├── 📄 index.html                    ← NEW ENTRY POINT (use this!)
+├── 📄 reflow-trident.html           ← OLD FILE (backup, can delete later)
+│
+├── 📁 css/
+│   ├── variables.css                ← Design tokens (colors, spacing)
+│   ├── reset.css                    ← CSS reset & base styles
+│   ├── animations.css               ← All @keyframes animations
+│   ├── layout.css                   ← Grid, container, header
+│   ├── components.css               ← Dropzone, overlays, buttons
+│   └── main.css                     ← Imports all CSS files
+│
+├── 📁 js/
+│   ├── config.js                    ← Error codes, device detection
+│   ├── ui.js                        ← DOM manipulation, state
+│   ├── worker.js                    ← PDF processing (Web Worker)
+│   ├── pdf-processor.js             ← Worker management, merging
+│   └── main.js                      ← Event handlers, initialization
+│
+├── 📖 README.md                     ← Project documentation
+├── 📖 REFACTORING_GUIDE.md          ← Migration guide
+├── 📖 ARCHITECTURE.md               ← Architecture comparison
+└── 🚀 start-server.bat              ← Quick start script (Windows)
+
+QUICK START:
+1. Double-click start-server.bat
+2. Open http://localhost:8000 in your browser
+3. Drag & drop a PDF to test!
